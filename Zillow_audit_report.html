@@ -1,0 +1,205 @@
+
+<style>
+  .rw { padding: 2rem 0; font-family: var(--font-sans); max-width: 1200px; margin: 0 auto; }
+  .rh h1 { font-size: 28px; font-weight: 600; color: var(--color-text-primary); margin: 0 0 8px; letter-spacing: -0.5px; }
+  .rh p { font-size: 14px; color: var(--color-text-secondary); margin: 0; font-weight: 400; }
+  .divider { border: none; border-top: 1px solid var(--color-border-tertiary); margin: 2rem 0; opacity: 0.6; }
+  .sec { font-size: 11px; font-weight: 600; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.1em; margin: 0 0 16px; }
+  .mg { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 2rem; }
+  .mc { background: var(--color-background-secondary); border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04); transition: all 0.2s ease; border: 1px solid var(--color-border-tertiary); }
+  .mc:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06); transform: translateY(-1px); }
+  .ml { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 8px; font-weight: 500; }
+  .mv { font-size: 32px; font-weight: 700; color: var(--color-text-primary); line-height: 1; }
+  .ms { font-size: 12px; color: var(--color-text-tertiary); margin-top: 6px; }
+  .mp .mv { color: #2D7D1E; font-weight: 700; }
+  .mf .mv { color: #C73A3A; font-weight: 700; }
+  .chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 2rem; }
+  .cb { background: var(--color-background-primary); border: 1px solid var(--color-border-tertiary); border-radius: 8px; padding: 20px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); }
+  .ct { font-size: 14px; font-weight: 600; color: var(--color-text-primary); margin: 0 0 14px; }
+  .lr { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+  .li { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--color-text-secondary); font-weight: 500; }
+  .ls { width: 10px; height: 10px; border-radius: 2px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08); }
+  .cw { position: relative; width: 100%; }
+  .fl { list-style: none; padding: 0; margin: 0; }
+  .fi { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--color-border-tertiary); align-items: flex-start; }
+  .fi:last-child { border-bottom: none; }
+  .fic { font-size: 18px; margin-top: 2px; flex-shrink: 0; }
+  .fic.w { color: #E59B16; }
+  .fic.e { color: #D64141; }
+  .fic.i { color: #0967D2; }
+  .ft { font-size: 14px; color: var(--color-text-secondary); line-height: 1.7; }
+  .ft strong { font-weight: 600; color: var(--color-text-primary); }
+  .st { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .st th { font-size: 12px; font-weight: 600; color: var(--color-text-secondary); text-align: left; padding: 12px 12px; border-bottom: 2px solid var(--color-border-tertiary); background: var(--color-background-secondary); }
+  .st td { padding: 12px; border-bottom: 1px solid var(--color-border-tertiary); color: var(--color-text-primary); vertical-align: middle; }
+  .st tbody tr:hover { background: var(--color-background-secondary); }
+  .st tr:last-child td { border-bottom: none; }
+  .badge { font-size: 12px; padding: 4px 10px; border-radius: 6px; font-weight: 600; display: inline-block; }
+  .bp { background: #DEF4D4; color: #2D7D1E; }
+  .bf { background: #FCE5E5; color: #C73A3A; }
+  .pb { height: 6px; border-radius: 3px; background: var(--color-border-tertiary); margin-top: 6px; overflow: hidden; }
+  .pbi { height: 100%; border-radius: 3px; background: linear-gradient(90deg, #6FB60C 0%, #5BA30A 100%); }
+  @media (max-width: 768px) {
+    .rw { padding: 1.5rem; }
+    .rh h1 { font-size: 24px; }
+    .chart-row { grid-template-columns: 1fr; }
+    .mg { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+
+<div class="rw">
+  <div class="rh" style="margin-bottom:2rem">
+    <h1>Audit report — Agent mode: Zillow</h1>
+    <p>Sprint: 3/06 &nbsp;·&nbsp; Auditor: Riya &nbsp;·&nbsp; Total tasks in batch: 52 &nbsp;·&nbsp; Audited (with verdict): 31</p>
+  </div>
+
+  <p class="sec">Summary</p>
+  <div class="mg">
+    <div class="mc">
+      <div class="ml">Tasks audited</div>
+      <div class="mv">31</div>
+      <div class="ms">of 52 total</div>
+    </div>
+    <div class="mc mp">
+      <div class="ml">Pass</div>
+      <div class="mv">20</div>
+      <div class="ms">64.5% pass rate</div>
+    </div>
+    <div class="mc mf">
+      <div class="ml">Fail</div>
+      <div class="mv">11</div>
+      <div class="ms">35.5% fail rate</div>
+    </div>
+    <div class="mc">
+      <div class="ml">Pending audit</div>
+      <div class="mv">21</div>
+      <div class="ms">19 unaudited + 2 no verdict</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <p class="sec">Quality & completion distribution</p>
+  <div class="chart-row">
+    <div class="cb">
+      <div class="ct">Overall quality (31 tasks)</div>
+      <div class="lr">
+        <span class="li"><span class="ls" style="background:#E24B4A"></span>Bad (1)</span>
+        <span class="li"><span class="ls" style="background:#EF9F27"></span>Unsatisfactory (2)</span>
+        <span class="li"><span class="ls" style="background:#888780"></span>Adequate (3)</span>
+        <span class="li"><span class="ls" style="background:#378ADD"></span>Good (4)</span>
+        <span class="li"><span class="ls" style="background:#1D9E75"></span>Excellent (5)</span>
+      </div>
+      <div class="cw" style="height:190px">
+        <canvas id="qualityChart" role="img" aria-label="Bar chart of quality ratings. Bad: 1, Unsatisfactory: 8, Adequate: 3, Good: 12, Excellent: 7.">Bad 1, Unsatisfactory 8, Adequate 3, Good 12, Excellent 7.</canvas>
+      </div>
+    </div>
+    <div class="cb">
+      <div class="ct">Task completion (31 tasks)</div>
+      <div class="lr">
+        <span class="li"><span class="ls" style="background:#1D9E75"></span>Complete</span>
+        <span class="li"><span class="ls" style="background:#E24B4A"></span>Incomplete</span>
+      </div>
+      <div class="cw" style="height:190px">
+        <canvas id="completionChart" role="img" aria-label="Doughnut chart. Complete: 25, Incomplete: 6.">Complete: 25, Incomplete: 6.</canvas>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <p class="sec">Pass / fail by task category</p>
+  <div style="background:var(--color-background-primary);border:1px solid var(--color-border-tertiary);border-radius:8px;padding:1rem;box-shadow:0 1px 3px rgba(0, 0, 0, 0.05)">
+    <table class="st">
+      <thead>
+        <tr>
+          <th>Task category</th>
+          <th>Pass</th>
+          <th>Fail</th>
+          <th>Pass rate</th>
+        </tr>
+      </thead>
+      <tbody id="subtag-body"></tbody>
+    </table>
+  </div>
+
+  <hr class="divider">
+  <p class="sec">Key audit findings</p>
+  <ul class="fl">
+    <li class="fi">
+      <i class="ti ti-alert-triangle fic w" aria-hidden="true"></i>
+      <span class="ft"><strong>Time slot display is the top recurring issue.</strong> Multiple tasks were marked complete or "Good" despite the model not surfacing available tour time slots. Providing a Zillow link alone does not substitute for explicit slot availability unless that is the only mechanism the tool supports.</span>
+    </li>
+    <li class="fi">
+      <i class="ti ti-file-x fic e" aria-hidden="true"></i>
+      <span class="ft"><strong>Insufficient justification in open comments.</strong> Several annotations were flagged because the reasoning did not align with the rating chosen — particularly when degrading from Excellent to Good. Clear cause-and-effect reasoning is required in comments.</span>
+    </li>
+    <li class="fi">
+      <i class="ti ti-link fic w" aria-hidden="true"></i>
+      <span class="ft"><strong>UI button evidence missing from shared links.</strong> In at least one FAIL case, action buttons noted by the annotator were absent from the shared Gemini link and screenshots. If buttons disappear after link generation, this must be explicitly called out in comments.</span>
+    </li>
+    <li class="fi">
+      <i class="ti ti-repeat fic i" aria-hidden="true"></i>
+      <span class="ft"><strong>Redundant model responses not captured.</strong> One task had an extra response appearing after the link was generated that was not reflected in the annotation. Annotators must confirm the Gemini link matches what was seen during testing.</span>
+    </li>
+    <li class="fi">
+      <i class="ti ti-tool fic i" aria-hidden="true"></i>
+      <span class="ft"><strong>Redo requests raised for tool/model version issues.</strong> Two tasks flagged for redo — one due to generation via flash-lite (wrong model). These should be re-run with the correct model and fresh accounts.</span>
+    </li>
+    <li class="fi">
+      <i class="ti ti-chart-bar fic w" aria-hidden="true"></i>
+      <span class="ft"><strong>Rating scope confusion in booking flows.</strong> Some annotations penalized the model for post-confirmation property details outside search_and_discovery criteria. Auditor clarified these are not penalizable under current guidelines.</span>
+    </li>
+  </ul>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+new Chart(document.getElementById('qualityChart'), {
+  type: 'bar',
+  data: {
+    labels: ['1 - Bad','2 - Unsat.','3 - Adequate','4 - Good','5 - Excellent'],
+    datasets: [{
+      data: [1, 8, 3, 12, 7],
+      backgroundColor: ['#E24B4A','#EF9F27','#888780','#378ADD','#1D9E75'],
+      borderRadius: 4,
+      borderSkipped: false
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { display: false }, ticks: { font: { size: 10 }, color: '#888780' } },
+      y: { grid: { color: 'rgba(136,135,128,0.15)' }, ticks: { stepSize: 2, font: { size: 10 }, color: '#888780' }, beginAtZero: true }
+    }
+  }
+});
+
+new Chart(document.getElementById('completionChart'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Complete','Incomplete'],
+    datasets: [{ data: [25, 6], backgroundColor: ['#1D9E75','#E24B4A'], borderWidth: 0, hoverOffset: 4 }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false, cutout: '65%',
+    plugins: { legend: { display: false } }
+  }
+});
+
+const subtags = [
+  { name: 'Search + discovery', pass: 10, fail: 3 },
+  { name: 'Search + tour availability', pass: 5, fail: 2 },
+  { name: 'Search + tour + booking', pass: 3, fail: 3 },
+  { name: 'Tour availability + booking', pass: 2, fail: 2 },
+  { name: 'Search + booking', pass: 0, fail: 1 },
+  { name: 'Tour availability + booking (alt)', pass: 0, fail: 1 },
+];
+const tbody = document.getElementById('subtag-body');
+subtags.forEach(s => {
+  const total = s.pass + s.fail;
+  const rate = Math.round((s.pass / total) * 100);
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td>${s.name}</td><td><span class="badge bp">${s.pass}</span></td><td><span class="badge bf">${s.fail}</span></td><td style="min-width:90px"><span style="font-size:12px;color:var(--color-text-secondary)">${rate}%</span><div class="pb"><div class="pbi" style="width:${rate}%"></div></div></td>`;
+  tbody.appendChild(tr);
+});
+</script>
